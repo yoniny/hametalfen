@@ -1,0 +1,10 @@
+# רק הקבצים שמיועדים להורדה
+*
+!.gitignore
+!README.md
+!latest.txt
+!licenses.txt
+!Hametalfen-install.exe
+!Hametalfen-portable.exe
+!updates/
+!updates/*.hmu
